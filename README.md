@@ -1,7 +1,7 @@
 # Optinet Landing Page
 
 ## Live Demo
-
+[Open Live Site](https://kakabayewrejepberdi083-hue.github.io/optinet-landing-page/)
 
 Modern and responsive corporate landing page built with HTML and CSS for a network and connectivity solutions company.
 
